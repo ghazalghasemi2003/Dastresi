@@ -5,6 +5,7 @@ import WhyDastresi from "../WhyDastresi/WhyDastresi";
 import Available from "../Available/Available";
 import TopSales from "../TopSales/TopSales";
 import FavoriteBrands from "../FavoriteBrands/FavoriteBrands";
+import LatestArticles from "../LatestArticles/LatestArticles";
 const App = () => {
   return (
     <>
@@ -15,6 +16,7 @@ const App = () => {
       <Available/>
       <TopSales/>
       <FavoriteBrands/>
+      <LatestArticles/>
     </>
   );
 };
