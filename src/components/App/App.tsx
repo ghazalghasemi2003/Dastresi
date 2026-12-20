@@ -1,11 +1,11 @@
-
+import Header from "../Header/Header";
 
 const App = () => {
-    return ( 
-        <>
-            
-        </>
-     );
-}
- 
+  return (
+    <>
+      <Header />
+    </>
+  );
+};
+
 export default App;
