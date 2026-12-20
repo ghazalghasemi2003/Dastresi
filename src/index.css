@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@font-face{
+    font-family: "shabnam";
+    src: url("../fonts/Shabnam-FD.woff") format("woff");
+    font-style: normal;
+    font-weight: 400;
+}
+@font-face{
+    font-family: "shabnam";
+    src: url("../fonts/Shabnam-Medium-FD.woff") format("woff");
+    font-style: normal;
+    font-weight: 500;
+}
+@font-face{
+    font-family: "shabnam";
+    src: url("../fonts/Shabnam-Bold-FD.woff") format("woff");
+    font-style: normal;
+    font-weight: 700;
+}
+@theme{
+    --font-shabnam:"shabnam"
+}
+@layer base{
+    html,body{
+        font-family: var(--font-shabnam);
+        background-color: #f3f4f6;
+    }
+    .swiper-button-next , .swiper-button-prev{
+        @apply bg-white w-8! h-8! rounded-full p-2.5 shadow-xl border border-gray-300
+    }
+    .swiper-button-prev{
+        @apply right-[unset]! 
+    }
+    .swiper-button-next{
+        @apply  left-0!
+    }
+    .swiper-button-next svg , .swiper-button-prev svg{
+        @apply text-black
+    }
+    .swiper-pagination-bullet{
+        @apply bg-gray-300! w-2.75! h-2.75! opacity-75! shadow!
+    }
+    .swiper-pagination-bullet-active{
+        @apply bg-black!
+    }
+}
