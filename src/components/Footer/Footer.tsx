@@ -54,6 +54,12 @@ const Footer = () => {
     const handleLinkColorDefault=()=>{
         setLinkColorChange(null)
     }
+    const scrollToTop=()=>{
+        window.scrollTo({
+            top:0,
+            behavior:"smooth"
+        })
+    }
     return ( 
         <footer className="flex flex-col">
             <div className="bg-[#e2e8f0] w-full">
@@ -64,7 +70,7 @@ const Footer = () => {
                             <span>{elem.text}</span>
                         </div>
                     })}
-                    <a className="hidden xl:flex items-center gap-4 rounded-xl shadow text-xs p-2 bg-white cursor-pointer">
+                    <a onClick={scrollToTop} className="hidden xl:flex items-center gap-4 rounded-xl shadow text-xs p-2 bg-white cursor-pointer">
                         <span>برو بالا</span>
                         <span><ChevronUp width={18}/></span>
                     </a>
