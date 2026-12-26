@@ -47,7 +47,10 @@ npm run dev
 
 ## 📸 Screenshots
 
-Add screenshots of the project here.
+### Desktop Version
+![Desktop](./screenshots/desktop.png)
+### Mobile Version
+![Mobile](./screenshots/mobile.png)
 
 ## 👩‍💻 Developer
 
