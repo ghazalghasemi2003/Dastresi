@@ -24,7 +24,7 @@ A front-end clone of Dastresi built with React, TypeScript, and Tailwind CSS.
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/ghazalghasemi2003/Dastresi.git
 ```
 
 2. Navigate to the project directory:
